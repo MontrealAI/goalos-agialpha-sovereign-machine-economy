@@ -1,14 +1,14 @@
 {
-  "agi-job-card.json": "08af890b3d0254dbeb9c2698bf844a981370afdd7e5b59960dd556e88bef0f36",
-  "reviewer-brief.md": "50bd78ba0dbfb4bc40a83100fc88ce8d9e0e8502025c467e735203316f30fd5c",
   "evidence-docket.md": "6e1af03e4577957f3853b5361b6f643f80aec4b65ea1673dd54e24be5b919280",
-  "mission-contract.json": "b77dfe7f5532aa3c88f2772a3e5d0a622ccb3d7fa6eb33bb28129d4b47a68ff9",
+  "chronicle-entry.json": "78ef8873e658f27d3d226d420ef14f96f162ec8fbe4cd2d99c0723e3acc01e21",
+  "reusable-capability-package.json": "7bc44bfeb6dc1d88585f1562e868fd17cd56deeff6c42782d2202838fa638a9c",
+  "mission-contract.json": "922fe22dd9087294e1ba562ff218c5c584b386ec9ce6c581de600e146cbd3acf",
+  "proof-bundle.json": "17dfbe895f413780a471ce2b4b7a161b7720e8a8c5e1719516486e68d2c91b08",
+  "hashes.json": "345b43e89de0b1bf812396136bdea203f9952d90b10f9a7f9710af050b384fbd",
+  "selection-certificate.json": "146070e3d87d26853f74c930912e63d4609fa33361bda3691b9cbf788dce0da0",
+  "agi-job-card.json": "2e28da9e0a94f97fc8e9c9d7d8eb2699c45e6f53ca2d5575abdaae0c13d491fc",
+  "agent-constellation.json": "f152ae291965cba15df06a9eb0d0ae55efeba2bbde4a4d5bdf75b37ef35e97cd",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
-  "reusable-capability-package.json": "ee8280f10e4f297e6f7ebfbc5254945f7108d0ba0514ef17d92515c591055101",
-  "agi-node-validation-certificate.json": "c9dde52fafeca929decc68c1bf5842c2fd9f3bbee04647e44917ec59fd6439d2",
-  "chronicle-entry.json": "86e5d7dfc0a8fc055b685190152138dfd10b8fd32aef736ef762acfa0f76b0ef",
-  "agent-constellation.json": "b001c7961c384c2a27464625c822cb6f77a0da81541a90bd495baccd60d4a413",
-  "selection-certificate.json": "a0477437eed734b422a3936daab544f71d0a5ed7bb16106f6d7ed97797f69bcb",
-  "proof-bundle.json": "8141683ba8a783bfb4330a4f60dd815971625bd4a7bf61ecff6ef58b757500fb",
-  "hashes.json": "dd83821ba056668d904b3c8603a52b397054273bc1a579feeeb621cbd3b024a1"
+  "reviewer-brief.md": "50bd78ba0dbfb4bc40a83100fc88ce8d9e0e8502025c467e735203316f30fd5c",
+  "agi-node-validation-certificate.json": "fa34dc94bbe6a6bdb22d050e3b74878ec2bdcec6bd8790331921ed8056ab671e"
 }
