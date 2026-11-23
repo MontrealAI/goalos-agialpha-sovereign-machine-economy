@@ -1,14 +1,14 @@
 {
+  "chronicle-entry.json": "abd1b1c665d3dacd497ab05a6195673c2d6756f043cb533f3b0a9286a9a17e68",
+  "agi-job-card.json": "3ffdf9de212b96dd26354cb61c4a994b7b296cf6f43c3b16987bf4dd88f015af",
+  "agent-constellation.json": "a5d3e762f5cda821166485c9c6b0787403fd943618e6bdd0cba714137cfb34ed",
+  "reusable-capability-package.json": "382436eba51cf2ff37f95c9c346fa23e4560be419228a0711760b9da763deb8c",
+  "mission-contract.json": "2754f1273640c94a38efb3e25bbd37014f19eabbfae6003e44573f0606f92e4e",
   "evidence-docket.md": "41c3acc6009df67e231d8b44d5a1d114a6b1e0f15907d844b99041e89f63fd4c",
-  "chronicle-entry.json": "758f272b72c948a0929fa56ca7fd605e848c552cefc8feef1ff834d8ad561846",
-  "reusable-capability-package.json": "e0712c0c1abef6e000bc78df0085124273f76dda64c0a6de272aba10b81dba58",
-  "mission-contract.json": "896f42e904c6a67c2f79c68ef709f94e809e907738306f84a2f2a5ea7e39e536",
-  "proof-bundle.json": "f927114b075a4c714cf95d4f4e0bb7ff938bb874778206e503061bffa11e89ff",
-  "hashes.json": "5291ef6aad3418c56b8147bd697c99c5432f1fc6613dd20899e392d7a7e97a83",
-  "selection-certificate.json": "82ae76bf25b1f54c8e60e5587459e43851e72d9f8c87acd89d83dab9963f4f31",
-  "agi-job-card.json": "1624ed7189952251b743e70302cbf9994408a8451bbf587bd38a4cd72b3f685d",
-  "agent-constellation.json": "af296fc1be9b53e07e38550a7526849e412cacb333a2148523f11986c9da7e7c",
+  "selection-certificate.json": "283086dc9d935aba8de4f1f57c00fe9c1a454c69e36d367c1f7d4c3f585275a9",
+  "hashes.json": "85bde69afebc6913cb1b2ca092c51e3f010800b7bd68e25dacd600dff14753b9",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
   "reviewer-brief.md": "6ed68022325c40cd9fccd7863d5c279c4fbc5b24c7f2eba38b03abf8373d55e1",
-  "agi-node-validation-certificate.json": "59d01bee63f6f5cb4384f18e694138b5e6ea88e0d616bee8783a6682d4b0c48e"
+  "agi-node-validation-certificate.json": "0322891ab8dc3d403b817093274da81f1311c8cb55d1483ae445f1dce29aa215",
+  "proof-bundle.json": "365f5030348d581fcb68970d0b0dd6405c0cf6f5a216fe6792a38f50433548b9"
 }

@@ -1,14 +1,14 @@
 {
+  "chronicle-entry.json": "60e0ee8b37e3ee9f5aaee5262aa7b51e283f8057afa2377bfa58caa98151ccd9",
+  "agi-job-card.json": "677751a5ffae6cc6f865fb0d62f40b80df5eedfd128a3569004a3834781e3f6d",
+  "agent-constellation.json": "894ef91d5d7ddf0fc98b7ed9f27d20ef7bb1bf1ced055fa4ccee29fefa0f7120",
+  "reusable-capability-package.json": "cc12112b7bf6800e2b75271f8d32bd05862f53d1044f18cb18715d5054467aa5",
+  "mission-contract.json": "467b795024d1829d1e719552584080ba0d822e3712da71338faece62f7e9aea2",
   "evidence-docket.md": "d955e570d537d4b16929cb317f8dbc713159518cac712f91627e5c4a1ec398a9",
-  "chronicle-entry.json": "6d8c5255439031ae53bfaea4b4a989845587c6d430fc763ac4026324ca665bc3",
-  "reusable-capability-package.json": "7275ecc812ca16fb3c641fb4f819d87dd5946acb6eb66ffe24e8bf3f5ca7fda5",
-  "mission-contract.json": "d0bb3663f85eefe0621e324e072d8d2158cf13697b60260c921e378bccc0f378",
-  "proof-bundle.json": "8e86154e6b6a78653b440402501aef2ab1f04ba0d75e4884a48b7684266cf06c",
-  "hashes.json": "14e2dc1ed39624631aefe02bd55ee0035d4e127c0e6d4d031e299aa927dfed4b",
-  "selection-certificate.json": "bd41a36763c278e2f965c7facec2d958652129cb1aaddacd9c953d3a19556197",
-  "agi-job-card.json": "541f979696c939b1816c28a20548c0799e573b965113f314083aa3a839811168",
-  "agent-constellation.json": "2e474d0a14b1b3422343b90f1bea72f360d6215e91b86eb014c1b6f00cb82fba",
+  "selection-certificate.json": "74d146d0c371d55b805edcca93ee5389323ae07e3796bdcc654b69410b1c4858",
+  "hashes.json": "e70b04145e3fbdb5113129d8c2b406a39d5d51424d81e21c7df3da828d277106",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
   "reviewer-brief.md": "0a990250767b28a3cb66d3358a32bad8a3efa1520cdc75437ee1fe10f82f1a91",
-  "agi-node-validation-certificate.json": "964e7135e249f31ddce6026fd2475cb0950b02745d3ac9550e4c91437af0f1da"
+  "agi-node-validation-certificate.json": "5da046b2765debc11b86136f7722e7f60e80ea70b3baa2b7e7f017f202b56fe6",
+  "proof-bundle.json": "d4bce4082e015c95887651fd37d8f4a60332f6702d6564889917bf94659afbcc"
 }

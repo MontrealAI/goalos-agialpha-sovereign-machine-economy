@@ -1,14 +1,14 @@
 {
+  "chronicle-entry.json": "e4d07ba0689884c594da2c5bc4c8533860d03b81cd445a3ffe1751d2bba574d0",
+  "agi-job-card.json": "29b0f550040d945785f19dcff2fba6b86f19a46eb1572260874b3ae641330d53",
+  "agent-constellation.json": "aba4dd1cdbc47d05aa3d9608d0bf4995cc703445616c952046a3827521d1ea98",
+  "reusable-capability-package.json": "8d35f44bfd66317412c8eb5a864afbaeeff7451b2e96bfac7b20ae5d6b829c97",
+  "mission-contract.json": "a9db9f15cf9107da78cba5d2e892d0b771ef0e7b7f5f13bad3057cdf0cbd8133",
   "evidence-docket.md": "5a825ccd87de2d944c2528cd8a3f166924f6bc186f33c79aeb3ee5091294b096",
-  "chronicle-entry.json": "ad18363788f700f5a901ea644c50184fa55d7402cdc543b999c76d8a69e2123b",
-  "reusable-capability-package.json": "14e3685820f674c12daf34bc10fc27d268045747f3639278a2ebf50fae9fe60f",
-  "mission-contract.json": "a6ef15f215a51f6241c98fb600e60ce99cd6159789d99fedb0abbe6aedcda025",
-  "proof-bundle.json": "63692fe5d9d40f49548816e0870615f999c90c6a44a73c62de2c768c07c10ad9",
-  "hashes.json": "2df0d0307d07c011a5c28c5c4122e06fd0f6e87300c99b6927196950d5024aee",
-  "selection-certificate.json": "0475e929d31e318b1cf33d6fdf438ccbf0800137d6c99a0c1a8b5ccfe0596e16",
-  "agi-job-card.json": "f43e0944ba24f0ff3c4190ef3b08389e12ce7643924d963f5eb6ef4398612b58",
-  "agent-constellation.json": "a8202d155b38262dc5d076c5d4a2f604b40053ccf2488f2c30ff4204da258656",
+  "selection-certificate.json": "9da56cb3e2b0d77062bf4b06c690cc9c874d72cb1e3a84a599c210253dd0c60b",
+  "hashes.json": "233f0e24d85b71d0426c85e23ed7b7b9e31a4e11156a11ccd0262e8452f36b16",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
   "reviewer-brief.md": "f6f7eb73a34872a37438dc1b327923b535d8e9c56d0e2605971e23087588befc",
-  "agi-node-validation-certificate.json": "c0bd4084954bc68b5c47d0b3a282978d881969139469aa488a91edc4626b9263"
+  "agi-node-validation-certificate.json": "e29356626434565d617c671110867aeb0c7df04b929616c5209dee38e8eb9671",
+  "proof-bundle.json": "c0a7baf127c8bac770c6df918f256700ed9619668e5505fa510e0c47f018de4b"
 }
