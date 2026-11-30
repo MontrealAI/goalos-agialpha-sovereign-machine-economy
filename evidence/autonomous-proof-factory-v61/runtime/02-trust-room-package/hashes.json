@@ -1,14 +1,14 @@
 {
-  "chronicle-entry.json": "abd1b1c665d3dacd497ab05a6195673c2d6756f043cb533f3b0a9286a9a17e68",
-  "agi-job-card.json": "3ffdf9de212b96dd26354cb61c4a994b7b296cf6f43c3b16987bf4dd88f015af",
-  "agent-constellation.json": "a5d3e762f5cda821166485c9c6b0787403fd943618e6bdd0cba714137cfb34ed",
-  "reusable-capability-package.json": "382436eba51cf2ff37f95c9c346fa23e4560be419228a0711760b9da763deb8c",
-  "mission-contract.json": "2754f1273640c94a38efb3e25bbd37014f19eabbfae6003e44573f0606f92e4e",
-  "evidence-docket.md": "41c3acc6009df67e231d8b44d5a1d114a6b1e0f15907d844b99041e89f63fd4c",
-  "selection-certificate.json": "283086dc9d935aba8de4f1f57c00fe9c1a454c69e36d367c1f7d4c3f585275a9",
-  "hashes.json": "85bde69afebc6913cb1b2ca092c51e3f010800b7bd68e25dacd600dff14753b9",
+  "reusable-capability-package.json": "9b3501c3175bf085dd149b9c343aac149a8e640a157123d6996fe3edd546a73f",
+  "chronicle-entry.json": "40f8f9c47bc5eed92e47b7dde7089b93fb39aa3d0cbe7c7eb4373d3ab91b50d2",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
+  "hashes.json": "f9f0fbeb15b28cedb2dc31a0bbd7bf78367540c97b06ccfbd3f90a340e36d89d",
+  "agi-node-validation-certificate.json": "fae8a81cf9aba63f70df545f79aa40ffb4d73f0645900c1db1bf69e22b306c51",
+  "proof-bundle.json": "e27fe60e8ca5fe61a128b319d817573bfc5422f86c1a06e8f2deb024f9c32366",
   "reviewer-brief.md": "6ed68022325c40cd9fccd7863d5c279c4fbc5b24c7f2eba38b03abf8373d55e1",
-  "agi-node-validation-certificate.json": "0322891ab8dc3d403b817093274da81f1311c8cb55d1483ae445f1dce29aa215",
-  "proof-bundle.json": "365f5030348d581fcb68970d0b0dd6405c0cf6f5a216fe6792a38f50433548b9"
+  "mission-contract.json": "4d36345f9c47ecf1babefac7f8ba7962299761a460087955ff9596bc901afe23",
+  "agi-job-card.json": "52ed5c1ebcc42a29d8a4f9175e9a77da5ed26b38bb096a4a647b3f6666ef6d5c",
+  "evidence-docket.md": "41c3acc6009df67e231d8b44d5a1d114a6b1e0f15907d844b99041e89f63fd4c",
+  "selection-certificate.json": "010679331dca348c3915f3a95c4ab6694ebcd00c1182da6c0d28475613366fbe",
+  "agent-constellation.json": "0e0f584a62bb5ba38d1130b3d80fd2dc97d926a15483ba0083a5da506d278ac9"
 }
