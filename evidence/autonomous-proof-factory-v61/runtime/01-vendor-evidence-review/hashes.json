@@ -1,14 +1,14 @@
 {
+  "agi-node-validation-certificate.json": "81cd72f891492b7ed6364ebfe3d77bb9919c6a937428a6c9bde8deccb476e8ac",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
-  "chronicle-entry.json": "5e21577ac404b1eb36cd7138900fcd68b2cf71249cb260c812503f7156757bd3",
-  "agi-job-card.json": "9f281ce70301dd95471782a43d66fd050838aea3549c75a3400d33ec86da70f9",
-  "agent-constellation.json": "e4783953995abbab5cd2aff03bbbd0ac65fe8a170fac4638dd6d16af4fa299be",
-  "reusable-capability-package.json": "9f7fe2efa1feb67466c6fb275c2a42fef456126678757d1896bea7c89397bc9b",
-  "agi-node-validation-certificate.json": "a25bb1ec41f6145314fb6a10aab96f8e65c050002d49e33aee4c1a2934dea794",
-  "hashes.json": "9cb3787925aac12eee1571f76d20b8bb945ba6585c3957ab24192bf4ae7b093d",
-  "proof-bundle.json": "1d9fba658727d1cd54be196021b0384ee79daa04a9fcb7a91ba9d58060329b72",
-  "selection-certificate.json": "83d3bc3eaf0b5b16f9ae58cb4e3118717bbe364ffbac0106ce3749edb9220bda",
+  "selection-certificate.json": "29fc3e3acef10c03209051b793c66b59c85c55dbb9206b3da61ec7c0e8f8b66a",
+  "reusable-capability-package.json": "9bfddb01f60b64209e98d1884d7107163eded53680c204d57da94937c1598bfc",
   "evidence-docket.md": "5a825ccd87de2d944c2528cd8a3f166924f6bc186f33c79aeb3ee5091294b096",
+  "proof-bundle.json": "79499abf1809547ba230c18c34adec5633c63d6a33eb2056bdc13a470463ff07",
+  "chronicle-entry.json": "280f8169b961c99e5f96b66bfbcf8fd19135f5289717ab0da5da79c6c98a91bd",
+  "agent-constellation.json": "293a9f9a059154b0d1f13593d0e4fc02c3cd23227d686738612e7dcfe4056e11",
+  "agi-job-card.json": "f4bbca21f07aa3bdd8abb3181027e1d3bf22f0a515b63e70687643c16453a9cd",
+  "mission-contract.json": "30a82b1a3b682b30db8d7b6f925996e7091770f14005cd8d157df3c85eae2803",
   "reviewer-brief.md": "f6f7eb73a34872a37438dc1b327923b535d8e9c56d0e2605971e23087588befc",
-  "mission-contract.json": "2d818d38db61bc3286ef7cefe7f826a13e7ac23032d7694a3e74b1568dbbd1ac"
+  "hashes.json": "75361ad333dbed79b0eac4e7ad4ed3ad6c9de4a708b95cee2cbcaca567d786ed"
 }

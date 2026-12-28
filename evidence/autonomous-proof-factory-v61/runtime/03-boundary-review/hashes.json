@@ -1,14 +1,14 @@
 {
+  "agi-node-validation-certificate.json": "b3380add7599de2b7a3b99ac0c518f31e012d7a43098bf5abdec76b570bc297c",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
-  "chronicle-entry.json": "33dc3d26624c69cf534339f369d5396aebc3e1a0546b1d682128940c1a51ce40",
-  "agi-job-card.json": "f313135875e631b24468e48b56af1560a32504428bccfa655fb9241da4f95820",
-  "agent-constellation.json": "31fe1b99b56e942a8bf01e427c386a7c8cad07ac66af61c69ea050e5c5f7e6ed",
-  "reusable-capability-package.json": "58f3b52b159d7ad49f70dbc3d67793c825f4ab404adff65cb5720f2253535281",
-  "agi-node-validation-certificate.json": "41ca9a4c9b0afec32ae755e16f90a199215cd688ccd5af78d418a76b483192ee",
-  "hashes.json": "42febae567b276ece649f6227f9f4a99e366aa178287c8e4b46af96bbaa2f352",
-  "proof-bundle.json": "57da74808cae68283ace34a365116b1cef49dd9e2824b005856ca76106c6e7a8",
-  "selection-certificate.json": "734d0b98b421ca0e7021daa4c0b9ca37691602708dd9f5698e82ab9bfce7b1b5",
+  "selection-certificate.json": "a2c913ad9cd53ea3f862f92f6794ee37d657f69c9038f1a5a29100135911ae40",
+  "reusable-capability-package.json": "d71bd89f66ae5c6590c3957ddbcff5dea09a568bf7a8861746f7022cec969271",
   "evidence-docket.md": "d955e570d537d4b16929cb317f8dbc713159518cac712f91627e5c4a1ec398a9",
+  "proof-bundle.json": "3ac54925379cbd0686ddf1bb190336cd433a8c6f70d4b83b3e6cdf9eb42ffaea",
+  "chronicle-entry.json": "6d631cb44c923c45db2ac3eee762e32fa78d3120cbb3809b59db3b6a3ec98f81",
+  "agent-constellation.json": "a0faf704a7f7610145b5767baea5ba45b5289d807aeb55113ce8f6491f61f3e1",
+  "agi-job-card.json": "f4961afef03779429e45ba96bc60508b1cdf2b86b1c7a30b30d3615a415a8efd",
+  "mission-contract.json": "d29a052689631f4db00b77fbb17399ca248d905f1890e7ac57d305950304a279",
   "reviewer-brief.md": "0a990250767b28a3cb66d3358a32bad8a3efa1520cdc75437ee1fe10f82f1a91",
-  "mission-contract.json": "2bd5a928fec5c8dc1cdd204641d1966ceb769d0195b69cde174f5f618c474436"
+  "hashes.json": "67d1eb07cc5600205272c686534b501583e7c8eae408e8140e7dfbb6bb245a72"
 }

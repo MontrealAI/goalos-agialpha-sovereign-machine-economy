@@ -1,14 +1,14 @@
 {
+  "agi-node-validation-certificate.json": "47fe4f612ebc0c016b72eaed82288e0909b90ada5649b2783abbeb9e0d202dc9",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
-  "chronicle-entry.json": "bd31283aae84f485de94c3460ebb0446fa6c918537ca40d5486322680808b98b",
-  "agi-job-card.json": "7c7780cf33c9425cf4273fe2ba597dbae1ce8c4a70d44000253a4c7e2679f73f",
-  "agent-constellation.json": "a44c37ecebcb4cd0a6439740490b9408f1e8ff6fd1137b7101ee0d3f95de653b",
-  "reusable-capability-package.json": "ee4da56743777be7019fe295b9cbcb2f12410e960d4e058a0ea47a2ebaabd163",
-  "agi-node-validation-certificate.json": "a9756f1116e14a8008b5caee08739a43930dd33f0fc91b5eae159bfc4be54f78",
-  "hashes.json": "a45970b7c1fdce78a5bce8c291a7e7613c0c9e92080ae7decd6d742e8bcab5aa",
-  "proof-bundle.json": "9bba2cd4effbaa8d051f195f721a3186f693568ded72cbb2e7e30ac74beb936c",
-  "selection-certificate.json": "7e60e64198989d9b68eaaef7d248f460217bdeab015d0cd16bd300d42301ff55",
+  "selection-certificate.json": "a79a68615467cc274b182d2111238bc90dd96f85231e4f490144664028f7f770",
+  "reusable-capability-package.json": "db28d1b6624724250cd61b8a85bfabedbaaccf7ac6922743b16adfe4a997fa20",
   "evidence-docket.md": "12b172791e62e2882865ee69f7fb440e771f524afd636df9f983967a49915220",
+  "proof-bundle.json": "eccc308ce293c3ebd32437b6b095f9e64358bb8c6cb0443e141c9a0972ef0a1a",
+  "chronicle-entry.json": "2f246fbd29f1e71e7056f54fba87ade30a7539020dc3c622858ec218861f30ee",
+  "agent-constellation.json": "fe5f4ea05305149e631c31d3fb5746265c8687c1f4f335d0171009ea62472923",
+  "agi-job-card.json": "3a33956f4b708506809a2b67b6372bf891d8a651d4716656c11aa75b9c3ecb06",
+  "mission-contract.json": "08ac0c4803c4606f4a49707ba2f12258c610428744f4eaf2ed13a2ff2e9e19f7",
   "reviewer-brief.md": "bf01c2bf176072d588bbcd2a8d3f9225a28d643b7843afdef09c0897a2dc5ece",
-  "mission-contract.json": "b655bf4a0847d8b313a67c01aa862319c3206b6bceb78bc4b9783c93285136e2"
+  "hashes.json": "219c6998f260efb82fabbdc25267500ad13c5c26f82a79a16e3a5157dae0248e"
 }

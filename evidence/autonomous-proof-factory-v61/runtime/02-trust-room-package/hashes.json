@@ -1,14 +1,14 @@
 {
+  "agi-node-validation-certificate.json": "0ac006c06fd64b711191bb6fd68aee22928d284897f4c45094e49b23f4ab5dfb",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
-  "chronicle-entry.json": "63a7313fc311be87b30fcc321b0a51b0c65a7c4c8d6cc4d1d39e1d65561ff829",
-  "agi-job-card.json": "ece1a20fab8aeb82f85b9070411c00889ae4dc358e33a637ecfcca5778d6a24a",
-  "agent-constellation.json": "fb48c00fb4291fba744003366243c4791e5e462a96881e13c7ae23098bfab5d8",
-  "reusable-capability-package.json": "6ef2038ce4e44736eaaa5fb49a0ef294caa68387c7f4f0a518c6e8cf4cc77049",
-  "agi-node-validation-certificate.json": "0764b9d7613236a1e70bb45cae0612df16d72d8df9ff0d5b7819c9905f5386ca",
-  "hashes.json": "0c37bb15ab90a29c6ddcea5fb9e21585b001f909f92f08015ddf38620a12e2e5",
-  "proof-bundle.json": "af5daab62cd54d5b951961cbfbaf9ac30609a9304acde3cbabf971ef6e5de4a0",
-  "selection-certificate.json": "e07b9a648c80c3f64c66a6f083e16f6d3f76d0e296f0ae5323579335f4a61438",
+  "selection-certificate.json": "fbd4ed7765503b3732f2860988dad9135fc8e6c3c34cfeaa35d967be2e6ca4d4",
+  "reusable-capability-package.json": "b53b342dc98425e2240d443ad8ac617a7a8996abc9d7a5c4f4ba608817f2a45a",
   "evidence-docket.md": "41c3acc6009df67e231d8b44d5a1d114a6b1e0f15907d844b99041e89f63fd4c",
+  "proof-bundle.json": "fa3e4fc3078403882485fa32f132c365d65fdbede33b0dab1f856db68210b405",
+  "chronicle-entry.json": "37582d692e69f0c299875ea866fbadbd74fb3ed4bac29ed41d651e903e531a2e",
+  "agent-constellation.json": "6b4b659e509b938401a11c4daff6ed1f82b21b975a311d2b75233ca513d0df62",
+  "agi-job-card.json": "81608503d247d383c29ad328228a49531d6a735778df0cdcfdc25f078e3955cc",
+  "mission-contract.json": "d33311629eb869f1d70f78a095beac74cdfb52091133b6a31ad7bc469b92b240",
   "reviewer-brief.md": "6ed68022325c40cd9fccd7863d5c279c4fbc5b24c7f2eba38b03abf8373d55e1",
-  "mission-contract.json": "23be5f1578c66008392e1642b54bb4fe6bed3a442a9ff0ddb2741f7a47f7b216"
+  "hashes.json": "99ece70c1f741bbb529fe1d418c0eec033929db47c590d2d43ecd37c8c4309cb"
 }

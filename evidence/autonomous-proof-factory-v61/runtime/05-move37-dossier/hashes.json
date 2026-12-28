@@ -1,14 +1,14 @@
 {
+  "agi-node-validation-certificate.json": "c2e2a2cbc899ec5fb07e465821263cf72e0fcfd7260c6d0eac45af74b2daf07a",
   "action-graph.csv": "382e199a5eca1b63ff270282a0322135d5d74e3cd1361e50d2bc8c885627e218",
-  "chronicle-entry.json": "dbb62ccb0a6cf9ede1b715dffbf167979cea1cdd769477a29c0356057ffd6b7e",
-  "agi-job-card.json": "b5f77a4896006b64dfea5fb4f4cc3046eec9ee6c777571dc52018e8a79b65333",
-  "agent-constellation.json": "ea3fecaa9d0321392b582ab53fd19c09b3c9e8f1b305786a4e076129820f340c",
-  "reusable-capability-package.json": "329b650e7b26090fb64c49982e30ba1a02c27918c083fae49d3acaefb4431fc8",
-  "agi-node-validation-certificate.json": "714f9e14a5b5d4f02c8deb3dac0b12819ffeef8f2c9a688dd4459ae7bd7c62c0",
-  "hashes.json": "6b7e2605167c5c75a97a15dde41b77d08000d564847c08aa458e9e31f646c056",
-  "proof-bundle.json": "cc3644ff4a4ab2a3b57a5d56853d9bd44543be4ee4dc4aa08bc625cb5620353a",
-  "selection-certificate.json": "5177b2eeb872d19e785c25534458fdf9975ac3a9b3b6ba6bec2242c9df409f73",
+  "selection-certificate.json": "3d54eb07df1122c943edb392bd5cbc76a4fb240b27333bb4a1a679e04fdee504",
+  "reusable-capability-package.json": "f9cd6cb53b5a49a12546cad8580e8a89a81dad83f520e57495a7a3ce41ecb494",
   "evidence-docket.md": "6e1af03e4577957f3853b5361b6f643f80aec4b65ea1673dd54e24be5b919280",
+  "proof-bundle.json": "09e98c2b0e847f57c27e4bcd33cb6f886b3b34c08361dbb939a7aac62961db41",
+  "chronicle-entry.json": "ff0bc1118b46f70fd65c12c997e40c422555d737a64e02abdc344abaf81b2ffa",
+  "agent-constellation.json": "ab45a033816e5763b5f6b61db82e06e849642e97f714d3f5b2a8cd8faead1504",
+  "agi-job-card.json": "743aa4dbefd707e60917eb871b3afa366d55fd331c06d8e91e5cfbff8284c664",
+  "mission-contract.json": "cae2ee6a59ab34142c4f584302deb963dd5f96e91547b095e77bad4d33c51ac0",
   "reviewer-brief.md": "50bd78ba0dbfb4bc40a83100fc88ce8d9e0e8502025c467e735203316f30fd5c",
-  "mission-contract.json": "a2bd0435335b9cc0b85dd0a173ce7b7e873797339ede71ace148e1ffa9cb7789"
+  "hashes.json": "ff772005c71a6f730368668b9e6f69dd9e48fbfdd375959462d049ce0257629b"
 }
